@@ -10,7 +10,7 @@ Resources:
 | izou.presence.strict   | returns an boolean, true if the addon can guarantee the user is near izou  |
 | izou.presence.general | returns an boolean, true if the user may be near izou (e.g. his phone is in the wifi)  |
 
-Events:
+Event-Descriptors:
 
 | ID | Description |
 |----|-------------|
