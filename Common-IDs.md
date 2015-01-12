@@ -1,6 +1,6 @@
 This is a place to share common id's.
 Every id starting with izou MUST to be in this document!
-We will try to update izou.system.
+Also Every common ID has to work with Objects of the JDK. (resource can contain hash maps/lists/primitives, but not proprietary classes) 
 ***
 
 Resources:
@@ -15,3 +15,5 @@ Event-Descriptors:
 | ID | Description |
 |----|-------------|
 |izou.alarm | if the type of event is based on comparing the current time a fixed or dynamic time AND the of the other systems reaction should be consistent ignoring environment variables |
+| izou.presence.general | see resources, this event does not mean the user is able to notice anything (can be used for warm-up|
+| izou.presence.strict | see resources |
