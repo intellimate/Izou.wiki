@@ -16,4 +16,5 @@ Event-Descriptors:
 |----|-------------|
 |izou.alarm | if the type of event is based on comparing the current time a fixed or dynamic time AND the of the other systems reaction should be consistent ignoring environment variables |
 | izou.presence.general | see resources, this event does not mean the user is able to notice anything (can be used for warm-up|
+| izou.presence.general.leaving | see resources, it means the user has probably left (he could have left a while ago)|
 | izou.presence.strict | see resources |
