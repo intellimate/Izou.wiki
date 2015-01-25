@@ -20,4 +20,5 @@ Event-Descriptors:
 | izou.presence.general.leaving | see resources, it means the user has probably left (he could have left a while ago)|
 | izou.presence.strict | see resources |
 | izou.FullResponse | Event for maximum response. Every component that can contribute should contribute to this Event. Examples: alarm, User coming home etc. Handle them carefully, they should be only fired rarely! |
-| izou.MajorResponse | Event for maximum response. Every component that can contribute should contribute to this Event. Examples: alarm, User coming home etc. Handle them carefully, they should be only fired rarely! |
+| izou.MajorResponse | Event for major response. Every component that is import should contribute to this Event. MajorResponse is intended to be the most common Response-Event |
+| izou.MinorResponse | Event for a Welcome with minor response. Only components that have information of great importance should contribute to this event! |
