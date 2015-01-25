@@ -19,3 +19,5 @@ Event-Descriptors:
 | izou.presence.general | see resources, this event does not mean the user is able to notice anything (can be used for warm-up|
 | izou.presence.general.leaving | see resources, it means the user has probably left (he could have left a while ago)|
 | izou.presence.strict | see resources |
+| izou.FullResponse | Event for maximum response. Every component that can contribute should contribute to this Event. Examples: alarm, User coming home etc. Handle them carefully, they should be only fired rarely! |
+| izou.MajorResponse | Event for maximum response. Every component that can contribute should contribute to this Event. Examples: alarm, User coming home etc. Handle them carefully, they should be only fired rarely! |
